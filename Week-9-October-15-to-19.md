@@ -1,0 +1,9 @@
+On Monday, my partner and I started working on adding comments to our perpetual motion code that explain what the code is doing. We had to work to decipher the rather convoluted, confusing parts of the code. But overall, this task was quite straightforward since we had been working on this code for a while. 
+
+On Tuesday, we tried to push our comments to GitHub, so we created two different branches and tried to merge them together. However, we encountered numerous merge conflicts when we tried to do this and could not figure out what to do for a while. After getting help, we learned that the command “git merge” would highlight the merge conflicts on PyCharm, and we manually resolved the conflicts and then pushed our code to GitHub. Then we were asked to program a fan to turn on. We did this by stripping and tinning the ends of the wires and putting it in a connector to plug into the multi-interface board.
+
+On Wednesday, we were given two new functions to put comments on. However, they already had comments on them so we instead learned how to use GitKraken and push and pull code from PyCharm. Through this, I became more comfortable using PyCharm and had a better understanding of its features.
+
+On Thursday, we played around with the PyCharm debugger and tried to use it to run through our robotic arm code. However, we were having problems with the kivy buttons being flipped on the VNC viewer on the tablet, so we updated the kivy folder in our raspberry pi to fix this issue. We also had trouble using the features that were supposed to enable us to step through individual lines of code in the debugger, and instead skipped to the heading of each new function regardless of which button we pressed. Unfortunately, we ran out of time and were unable to fix this problem. 
+
+I was absent on Friday.
