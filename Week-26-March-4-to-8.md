@@ -1,6 +1,6 @@
 On Monday, we gathered encoder values for the arm positions to dump sand on the square and circle plates. Then we spent a while testing these functions to ensure that they worked consistently. 
 
-
+[[images/IMG_1470.JPG]]
 
 On Tuesday, I spent the first half of the period working with Miles to try and figure out why the servo was behaving strangely. When we told it to move from positions 1 to 0, it would only twitch a little bit. After calling the set pwm function directly instead of the more user friendly function, we realized that one of the constants in the file was being set incorrectly. The next half of the period was spent working on the move function for the motors and seeing if there was a better way to make the motor move rather than calling the move function and then sleeping for a set amount of time. In stepper.py, I added a while loop that blocked the call to motor.move by checking to see if the motor was busy. Then I experimented with Doug to see if other slush motor functions would fit our purpose better, and we thought that maybe a function called goUntilPress would work, but it hadn’t been tested yet.
 
