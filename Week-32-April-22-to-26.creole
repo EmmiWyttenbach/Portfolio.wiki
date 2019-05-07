@@ -1,5 +1,6 @@
 On Monday, we tried to get our frequency generators as well as the read encoder function to work with an updated version of the cypress code. This did not work so we reverted back to the old one, and we verified that the plates worked. We began testing our encoder triggers, and soon realized that there was a bug in our code that made it so that we did not set the triggers properly, and after fixing this, it began working. Then we tested functions in our main.py that used the encoder triggers but it did not work. We went line by line through the code and made sure that it was the same as the test file, and we found a line of code that we needed to put in main.py to make it work. The first time we ran it after that, the triggers worked. However, after putting in an if statement that determined the direction the motor moved, the trigger did not work. We spent the rest of the period trying to figure out why the trigger worked in our test file but did not work in our main.py after we had ensured that the functions in each file were identical.
 
+
 [[images/IMG_1987.JPG]]
 this is an image of our frequency generator
 
