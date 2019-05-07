@@ -2,6 +2,9 @@ On Monday, we worked on getting our frequency generators to behave properly and 
 
 On Tuesday, we debugged our main.py and found that the trigger mode occupied the first four channels, which is why only one of the plates was not working after we set the cypress to trigger mode in our initialization. We moved the frequency generators to channels one and two in the second port and they began working perfectly. 
 
+[[images/IMG_1638.JPG]]
+this is a resonant frequency for the square plate
+
 On Wednesday, we went through the different frequencies for both the square and the circle and found ones that made patterns. Our plan was to make a new screen that had buttons with these different frequencies so that users would have a better understanding of what was happening. 
 
 On Thursday, we took pictures of the different frequency designs and started brainstorming what our kivy should be like. We decided to have an opening screen that would lead to a beginner and an advanced screen. The beginner screen would have buttons with pictures of different designs to that users could just push the button and the arm would deposit sand there and the frequency generators would be set to a specific frequency. 
