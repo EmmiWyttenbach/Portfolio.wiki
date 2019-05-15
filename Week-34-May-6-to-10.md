@@ -1,0 +1,9 @@
+On Monday, we worked on creating the different frequency designs in Solidworks. We did this for the whole period. I had not used Solidworks for about a year so I spent a while remembering how to use the different tools. I struggled with making the designs look more natural instead of so geometrically perfect. 
+
+On Tuesday, we finished making the different designs and then we took screenshots of them and began trying to put the images as backgrounds on the buttons. This proved to be difficult and after trying different ways that were suggested online, we were still unable to get it working. 
+
+On Wednesday, we were able to get the images on the buttons successfully. What we realized was that since the kivy was displaying a white square, the python file must not have been able to access the image properly. We checked the Chladni Plate project on the pi and saw that it did not have the images in it. We repulled the project from GitHub and then it worked. Later, we worked on finishing the circle plate images and putting all of the images onto the buttons. 
+
+On Thursday, we only had seven images for the circle plate but we had space for nine buttons, so we found two more resonant frequencies for the circle and made images for them. We also worked on cleaning up our code and testing all the buttons and their functions to make sure they worked. 
+
+On Friday, we talked to Mr. Harlow about our project and he suggested an improvement for our beginner screen. We programmed the buttons to clear the plates, scoop up sand with the arm and deposit it on the plates, and then play a resonant frequency so the sand would form a pattern. However, once the user muted it, there was no way to replay the same frequency without clearing the plate and depositing more sand, so we found a way to toggle the mute button to switch between muting the plates when they were playing a sound and replaying the most recent frequency when the plates were quiet. 
